@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Núcleo: componentes y tecnología para tu próximo PC.">
+  <title>núcleo | Componentes para PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+  <div class="promo">Envío gratis desde $5,000 MXN <span>·</span> Compra segura, juega sin límites</div>
+  <header class="site-header">
+    <div class="header-main wrap">
+      <button class="icon-btn menu-toggle" aria-label="Abrir menú">☰</button>
+      <a class="logo" href="#">núcleo</a>
+      <label class="search"><span>⌕</span><input type="search" placeholder="Busca procesadores, tarjetas gráficas y más..."></label>
+      <nav class="user-actions"><a href="#ayuda">♙ <span>Mi cuenta</span></a><a href="#productos">🛒 <span>Carrito (0)</span></a></nav>
+      <div class="mobile-actions"><a href="#ayuda" aria-label="Mi cuenta">♙</a><a href="#productos" aria-label="Carrito">🛒</a></div>
+    </div>
+    <div class="nav-row wrap">
+      <a href="#categorias">▦ &nbsp;Todas las categorías</a>
+      <a href="#productos">Componentes</a><a href="#productos">Periféricos</a>
+      <a href="#categorias">Almacenamiento</a><a href="#productos">Arma tu PC ↗</a><a class="offer" href="#productos">Ofertas</a>
+    </div>
+    <div class="mobile-search"><span>⌕</span><input placeholder="Busca tu próximo upgrade"></div>
+    <div class="mobile-nav"><a href="#productos">Componentes⌄</a><a class="offer" href="#productos">Ofertas</a><a href="#configurador">Arma tu PC ›</a></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">EL SIGUIENTE NIVEL EMPIEZA AQUÍ</p>
+        <h1>Más potencia.<br>Sin límites.</h1>
+        <p class="hero-description">Los componentes que tu próxima gran idea necesita.<br class="desktop-only"> Equipa, crea y juega a tu manera.</p>
+        <a class="button" href="#productos">Explorar componentes <span>＋</span></a>
+        <small>Hasta 25% de descuento en seleccionados.</small>
+      </div>
+      <div class="hero-image" role="img" aria-label="PC gamer con iluminación RGB"></div>
+    </section>
+
+    <section class="benefits wrap">
+      <div><span class="benefit-icon">♧</span><p><b>Envíos a todo México</b><small>Desde cierto monto, envío gratis</small></p></div>
+      <div><span class="benefit-icon">♢</span><p><b>Compra protegida</b><small>Pagos seguros y garantía</small></p></div>
+      <div><span class="benefit-icon">♧</span><p><b>Soporte especializado</b><small>Te ayudamos a elegir</small></p></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="wrap">
+        <div class="section-heading"><div><h2>Encuentra tu próximo upgrade</h2><p>Todo lo que necesitas, pieza por pieza.</p></div></div>
+        <div class="category-grid" id="categorias">
+          <a href="#productos"><span>▧</span>Tarjetas gráficas</a>
+          <a href="#productos"><span>⚙</span>Procesadores</a>
+          <a href="#productos"><span>▣</span>Memoria RAM</a>
+          <a href="#productos"><span>▤</span>Almacenamiento</a>
+          <a href="#productos"><span>▥</span>Tarjetas madre</a>
+          <a href="#productos"><span>▧</span>Fuentes de poder</a>
+        </div>
+
+        <div class="section-heading products-heading" id="productos">
+          <div><h2>Los favoritos del setup</h2><p>Potencia probada. Precios que convencen.</p></div>
+          <a href="#productos" class="all-link">Ver todos los productos →</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-photo"><span class="discount">-10%</span><button class="heart" aria-label="Añadir a favoritos">♡</button><img src="assets/img/rtx-4060.jpg" alt="Tarjeta gráfica GeForce RTX 4060"></div>
+            <p class="brand">NVIDIA</p><h3>GeForce RTX 4060 8 GB</h3><p class="spec">GDDR6 · Triple ventilador</p><p class="stock">● En stock</p><div class="price">$6,499 <small>$7,200</small></div><button class="button add-cart">Agregar al carrito <span>＋</span></button>
+          </article>
+          <article class="product-card">
+            <div class="product-photo"><span class="discount">-12%</span><button class="heart" aria-label="Añadir a favoritos">♡</button><img src="assets/img/ryzen-7600.jpg" alt="Procesador AMD Ryzen 5 7600"></div>
+            <p class="brand">AMD</p><h3>Ryzen 5 7600</h3><p class="spec">4.ª generación · Socket AM5</p><p class="stock">● En stock</p><div class="price">$3,799 <small>$4,300</small></div><button class="button add-cart">Agregar al carrito <span>＋</span></button>
+          </article>
+          <article class="product-card">
+            <div class="product-photo"><span class="discount">-15%</span><button class="heart" aria-label="Añadir a favoritos">♡</button><img src="assets/img/vengeance-rgb.jpg" alt="Memoria RAM Corsair Vengeance RGB"></div>
+            <p class="brand">CORSAIR</p><h3>Vengeance RGB 32 GB</h3><p class="spec">DDR5 · 6000 MHz · 2 × 16 GB</p><p class="stock">● En stock</p><div class="price">$1,899 <small>$2,200</small></div><button class="button add-cart">Agregar al carrito <span>＋</span></button>
+          </article>
+          <article class="product-card">
+            <div class="product-photo"><span class="discount">-11%</span><button class="heart" aria-label="Añadir a favoritos">♡</button><img src="assets/img/nv2-ssd.jpg" alt="SSD Kingston NV2 de 1 TB"></div>
+            <p class="brand">KINGSTON</p><h3>NV2 SSD 1 TB</h3><p class="spec">M.2 NVMe · PCIe 4.0</p><p class="stock">● En stock</p><div class="price">$1,299 <small>$1,500</small></div><button class="button add-cart">Agregar al carrito <span>＋</span></button>
+          </article>
+        </div>
+        <p class="tax-note">Precios en MXN. IVA incluido. Sujeto a disponibilidad.</p>
+
+        <section class="config-banner" id="configurador">
+          <div><p class="eyebrow">COMIENZA CON UNA CONFIGURACIÓN</p><h2>Tu PC. Tus reglas.</h2><p>Elige tus componentes y encuentra la combinación ideal para jugar,<br class="desktop-only"> crear o trabajar.</p><a class="button" href="#ayuda">Comenzar mi configuración <span>＋</span></a></div>
+          <div class="setup-card"><h3>Tu próximo setup</h3><div><span>01</span> Procesador <b>AMD Ryzen 5 7600</b><i>✓</i></div><div><span>02</span> Tarjeta gráfica <b>GeForce RTX 4060</b><i>✓</i></div><div><span>03</span> Memoria RAM <b>32 GB DDR5</b><i>✓</i></div><small>✓ Todo tus componentes son compatibles</small></div>
+        </section>
+        <div class="brands"><p>LAS MARCAS QUE MUEVEN TU MUNDO</p><div><b>AMD</b><b>NVIDIA</b><b>ASUS</b><b>intel</b><b>CORSAIR</b><b>Kingston</b></div></div>
+      </div>
+    </section>
+
+    <section class="help-section wrap" id="ayuda">
+      <div class="help-intro"><h2>Tecnología sí. Dudas no.</h2><p>Estamos aquí para ayudarte a elegir bien.</p><a href="mailto:hola@nucleo.example">¿No sabes por dónde empezar?<small>Habla con un especialista →</small></a></div>
+      <div class="faq">
+        <details><summary>¿Hacen envíos a todo México?</summary><p>Sí, contamos con cobertura nacional.</p></details>
+        <details><summary>¿Mis componentes tienen garantía?</summary><p>Sí, todos los productos incluyen garantía.</p></details>
+        <details><summary>¿Puedo recibir ayuda para armar mi PC?</summary><p>Claro, te orientamos sobre compatibilidad.</p></details>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="wrap newsletter-inner"><div><h2>Que no se te escape el próximo upgrade.</h2><p>Recibe ofertas, lanzamientos y consejos para tu setup.</p></div><form id="newsletter-form"><input type="email" placeholder="Tu correo electrónico" required><button class="button">Suscribirme <span>→</span></button><small id="newsletter-message">Al suscribirte aceptas nuestro aviso de privacidad.</small></form></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main"><div class="footer-brand"><a class="logo" href="#">núcleo</a><p>El corazón de tu próximo PC.<br>Componentes que llevan tu setup<br>al siguiente nivel.</p></div><div><h4>Comprar</h4><a href="#productos">Componentes</a><a href="#productos">Periféricos</a><a href="#productos">Ofertas</a><a href="#configurador">Arma tu PC</a></div><div><h4>Te ayudamos</h4><a href="#ayuda">Contacto y soporte</a><a href="#ayuda">Envíos y pagos</a><a href="#ayuda">Garantías y devoluciones</a><a href="#ayuda">Guía rápida</a></div><div><h4>Sobre Núcleo</h4><a href="#">Quiénes somos</a><a href="#">Términos de compra</a><a href="#">Políticas y condiciones</a><a href="#">Privacidad</a></div></div>
+    <div class="wrap footer-bottom"><span>© 2026 Núcleo. Todos los derechos reservados.</span><span>Visa · Mastercard · PayPal · Transferencia</span></div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="src/js/script.js"></script>
+</body>
+</html>

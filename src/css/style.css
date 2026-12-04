@@ -1,0 +1,596 @@
+*{box-sizing:border-box} 
+
+:root{--purple:#6845ed;
+    --purple-dark:#5634df;
+    --ink:#171923;--muted:#777b8b;
+    --page:#f5f6fa;
+    --lav:#eee8ff}
+    
+html{scroll-behavior:smooth}
+
+body{margin:0;font-family:Inter,Arial,sans-serif;
+    color:var(--ink);background:#fff;
+    font-size:14px}.wrap{width:min(1160px,calc(100% - 64px));
+    margin:auto}.promo{height:22px;background:var(--purple);
+    color:white;
+    text-align:center;
+    font-size:10px;padding:5px}
+    
+.promo span{padding:0 10px}
+
+.site-header{background:white;
+    border-bottom:1px solid #e8e9ef}
+
+.header-main{height:76px;
+        display:flex;
+        align-items:center;
+        gap:34px}
+    
+.logo{font-size:30px;
+    font-weight:800;
+    letter-spacing:-2px;color:var(--ink);text-decoration:none}
+
+.search,.mobile-search{height:40px;background:#f2f3f7;
+    border-radius:7px;
+    display:flex;
+    align-items:center;
+    padding:0 14px;gap:10px;
+    flex:1;color:#85899a}
+    
+.search input,.mobile-search input{border:0;outline:0;background:transparent;
+    width:100%;font:inherit;
+    font-size:12px}
+    
+.user-actions{display:flex;gap:28px}
+
+.user-actions a,.nav-row a{font-size:12px;
+    color:#282b36;
+    text-decoration:none}
+    
+.user-actions a{white-space:nowrap}
+
+.nav-row{height:42px;
+    display:flex;
+    align-items:center;
+    gap:58px;
+    border-top:1px solid #f0f0f4}
+    
+.nav-row .offer,.offer,.all-link{color:var(--purple)}
+
+.mobile-actions,.mobile-search,.mobile-nav,.menu-toggle{display:none}
+
+.hero{display:grid;
+    grid-template-columns:1fr 1fr;
+    min-height:340px;
+    background:#101119;
+    color:white}
+    
+.hero-copy{padding:52px max(32px,calc((100vw - 1160px)/2));
+    padding-right:32px;
+    display:flex;flex-direction:column;
+    align-items:flex-start;justify-content:center}
+    
+.eyebrow{font-size:9px;
+    letter-spacing:.08em;
+    color:#b7a5ff;
+    font-weight:700;margin:0 0 16px}
+    
+.hero h1{font-size:48px;line-height:1.03;
+    letter-spacing:-2px;margin:0 0 18px}
+    
+.hero-description{font-size:13px;
+    line-height:1.6;color:#c5c6d0;
+    margin:0 0 24px}
+    
+.button{border:0;border-radius:6px;
+    background:var(--purple);color:#fff;
+    text-decoration:none;padding:13px 18px;
+    font:600 12px Inter,Arial;
+    display:inline-flex;justify-content:space-between;
+    align-items:center;
+    gap:22px;cursor:pointer;
+    transition:.2s}
+    
+.button:hover{background:var(--purple-dark);
+    transform:translateY(-1px)}
+    
+.hero-copy small{font-size:9px;color:#aeb0bd;
+    margin-top:17px}
+    
+.hero-image{background:#111 url("../../assets/img/pc-gamer-hero.jpg") center/cover no-repeat;
+    min-height:340px}
+
+.benefits{height:76px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    align-items:center;gap:20px}
+    
+.benefits>div{display:flex;align-items:center;
+    justify-content:center;gap:12px}
+
+.benefit-icon{color:var(--purple);
+    font-size:22px}
+
+.benefits p{margin:0;display:grid;gap:4px}
+
+.benefits b{font-size:11px}
+
+.benefits small{font-size:9px;color:var(--muted)}
+
+.catalog-section{background:var(--page);padding:42px 0 0}
+
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:22px}
+
+.section-heading h2,.help-section h2{font-size:23px;letter-spacing:-.6px;margin:0 0 6px}
+
+.section-heading p,.help-section p{font-size:11px;color:var(--muted);margin:0}
+
+.category-grid{display:grid;grid-template-columns:repeat(6,1fr);
+    gap:12px;margin-bottom:38px}.category-grid a{height:68px;
+    background:white;border-radius:8px;
+    text-decoration:none;color:#252735;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:7px;
+    padding:12px;
+    font-size:10px;
+    font-weight:600}
+    
+.category-grid span{font-size:17px;
+    color:var(--purple)}
+    
+.products-heading{margin-bottom:20px}
+
+.all-link{font-size:10px;
+    text-decoration:none}
+    
+.product-grid{display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px}.product-card{background:white;
+    border-radius:9px;
+    padding:12px;
+    min-width:0}
+    
+.product-photo{height:142px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fff}
+    
+.product-photo img{width:100%;
+    height:100%;
+    object-fit:contain}
+    
+.discount{position:absolute;
+    left:0;
+    top:0;
+    background:#f0eaff;color:var(--purple);
+    font-size:9px;
+    padding:4px 7px;border-radius:3px}
+    
+.heart{position:absolute;
+    right:0;
+    top:0;
+    border:0;
+    background:none;
+    color:#73788b;
+    font-size:20px;
+    cursor:pointer}
+    
+.brand{font-size:8px;
+    color:#73788b;
+    margin:8px 0 5px}
+    
+.product-card h3{font-size:14px;
+    margin:0 0 5px}
+    
+.spec{font-size:9px;
+    color:var(--muted);
+    margin:0 0 9px}
+    
+.stock{font-size:9px;
+    color:#15965d;
+    margin:0 0 7px}
+    
+.price{font-size:19px;
+    font-weight:800}
+    
+.price small{font-size:8px;
+    color:#999;
+    text-decoration:line-through;
+    margin-left:8px;
+    font-weight:400}
+    
+.add-cart{width:100%;
+    margin-top:10px;
+    padding:10px 12px;
+    font-size:10px}
+    
+.tax-note{font-size:9px;
+    color:#9295a2;
+    margin:18px 0 28px}
+    
+.config-banner{background:#171824;
+    color:white;
+    border-radius:12px;
+    padding:26px 34px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:center}
+    
+.config-banner h2{font-size:29px;
+    margin:0 0 8px}
+    
+.config-banner p:not(.eyebrow){font-size:11px;line-height:1.6;
+    color:#c5c6d0;
+    margin:0 0 20px}
+    
+.config-banner .button{background:#8866ff}
+
+.setup-card{background:#282a3a;
+    border-radius:8px;padding:14px}
+    
+.setup-card h3{font-size:12px;
+    margin:0 0 10px}
+    
+.setup-card>div{background:#353748
+    ;border-radius:4px;padding:9px
+    ;margin:5px 0;
+    font-size:9px;
+    color:#c9cad4;
+    display:flex;
+    gap:8px;
+    align-items:center}
+    
+.setup-card>div span{color:#a995ff}
+
+.setup-card>div b{margin-left:auto;
+    color:white;
+    font-weight:500}
+    
+.setup-card i{color:#67d5a0;
+    font-style:normal}
+    
+.setup-card small{display:block;
+    color:#70d8a9;
+    font-size:8px;
+    margin-top:10px}
+    
+.brands{padding:32px 0 38px;
+    text-align:center}
+    
+.brands>p{font-size:8px;
+    color:#9699a7;
+    margin:0 0 22px}
+    
+.brands>div{display:flex;
+    justify-content:space-around;
+    color:#5d6272;
+    font-size:16px}
+    
+.help-section{display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;padding:40px 0}
+    
+.help-intro>a{display:flex;
+    flex-direction:column;
+    gap:9px;margin-top:26px;
+    padding:20px;
+    background:#f0ebff;
+    border-radius:8px;
+    text-decoration:none;
+    color:#252535;
+    font-weight:700}
+    
+.help-intro>a small{font-size:10px;
+    color:var(--purple);
+    font-weight:500}
+
+.faq details{padding:14px 0;
+    border-bottom:1px solid #ececf1;
+    font-size:11px}
+    
+.faq summary{font-weight:700;
+    cursor:pointer}
+
+.faq details p{padding-top:8px}
+
+.newsletter{background:#eee7ff;
+    padding:34px 0}
+    
+.newsletter-inner{display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:35px}
+    
+.newsletter h2{font-size:21px;
+    margin:0 0 8px}
+    
+.newsletter p{font-size:10px;
+    color:#77718f;
+    margin:0}
+    
+.newsletter form{display:grid;
+    grid-template-columns:minmax(180px,300px) auto;
+    gap:8px}
+    
+.newsletter input{border:1px solid #ded7f5;
+    border-radius:5px;
+    padding:12px;
+    font:inherit;
+    font-size:10px}
+    
+.newsletter form small{grid-column:1/-1;font-size:8px;
+    color:#888}
+
+.newsletter .button{padding:11px 16px}
+
+.footer{background:#101119;
+    color:#d8d9e1;
+    padding:35px 0 18px}
+    
+.footer-main{display:grid;
+    grid-template-columns:2fr 1fr 1.3fr 1.2fr;
+    gap:35px;padding-bottom:35px}
+    
+.footer .logo{color:white;
+    font-size:27px}
+    
+.footer-brand p{font-size:10px;
+    line-height:1.7;
+    color:#a6a8b4}
+    
+.footer-main h4{font-size:10px;
+    margin:5px 0 14px;
+    color:white}
+    
+.footer-main>div:not(:first-child){display:flex;
+    flex-direction:column;gap:10px}
+    
+.footer-main>div>a{font-size:9px;
+    color:#a6a8b4;
+    text-decoration:none}
+    
+.footer-bottom{border-top:1px solid #2a2b34;
+    padding-top:16px;
+    display:flex;
+    justify-content:space-between;
+    font-size:8px;color:#9295a2}
+    
+.toast{position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translate(-50%,20px);
+    background:#171824;
+    color:white;
+    padding:12px 18px;
+    border-radius:8px;
+    font-size:12px;
+    opacity:0;pointer-events:none;
+    transition:.25s}
+    
+.toast.show{opacity:1;
+    transform:translate(-50%,0)}
+    
+\n@media(max-width:700px){body{font-size:13px}
+
+.wrap{width:calc(100% - 28px)}
+
+.promo{height:19px;
+    font-size:8px;
+    padding:4px}
+    
+.header-main{height:54px;
+    gap:10px}
+    
+.logo{font-size:25px}
+
+.menu-toggle{display:block;
+    border:0;
+    background:none;
+    font-size:17px;
+    padding:0;color:#333}
+    
+.search,.user-actions,.nav-row{display:none}
+
+.mobile-actions{display:flex;
+    margin-left:auto;gap:15px}
+    
+.mobile-actions a{color:#252735;
+    text-decoration:none;
+    font-size:17px}
+    
+.mobile-search{display:flex;
+    margin:0 14px 8px;
+    height:34px;
+    font-size:18px}
+    
+.mobile-nav{display:flex;
+    justify-content:space-between;
+    padding:8px 14px 10px;
+    font-size:10px}
+    
+.mobile-nav a{color:#333;
+    text-decoration:none}
+    
+.hero{display:flex;
+    flex-direction:column}
+    
+.hero-copy{padding:24px 18px 20px;
+    min-height:190px}
+    
+.eyebrow{font-size:7px;
+    margin-bottom:10px}
+    
+.hero h1{font-size:29px;
+    letter-spacing:-1px;
+    margin-bottom:9px}
+    
+.hero-description{font-size:10px;
+    line-height:1.4;
+    margin-bottom:13px}
+    
+.hero-copy .button{font-size:9px;
+    padding:9px 12px}
+    
+.hero-copy small{font-size:7px;
+    margin-top:9px}
+    
+.hero-image{min-height:160px;
+    background-position:center 48%}
+    
+.desktop-only{display:none}
+
+.benefits{height:auto;
+    padding:12px 14px;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:10px}
+    
+.benefits>div{justify-content:flex-start;
+    gap:10px}
+    
+.benefit-icon{font-size:17px;
+    width:18px;
+    text-align:center}
+    
+.benefits p{gap:2px}
+
+.benefits b{font-size:9px}
+
+.benefits small{font-size:8px}
+
+.catalog-section{padding:24px 0 0}
+
+.section-heading{margin-bottom:14px}
+
+.section-heading h2,.help-section h2{font-size:17px;
+    line-height:1.2}
+    
+.section-heading p,.help-section p{font-size:8px}
+
+.category-grid{grid-template-columns:repeat(2,1fr);
+    gap:8px;margin-bottom:27px}
+    
+.category-grid a{height:42px;
+    flex-direction:row;
+    align-items:center;
+    justify-content:flex-start;
+    padding:8px;
+    font-size:8px;
+    gap:8px}
+    
+.category-grid span{font-size:14px}
+
+.products-heading{align-items:flex-start}
+
+.all-link{font-size:8px;
+    white-space:nowrap}
+
+.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))
+    ;gap:8px}
+    
+.product-card{padding:8px;
+    border-radius:7px}
+    
+.product-photo{height:105px}
+
+.product-card h3{font-size:10px;
+    line-height:1.3;
+    min-height:25px}
+    
+.brand,.spec,.stock{font-size:7px}
+
+.price{font-size:14px}
+
+.price small{font-size:6px;
+    margin-left:3px}
+    
+.add-cart{font-size:8px;
+    padding:8px 7px;
+    margin-top:7px}
+    
+.tax-note{font-size:7px;
+    margin:12px 0 20px}
+    
+.config-banner{grid-template-columns:1fr;
+    padding:18px 14px;gap:14px;
+    border-radius:9px}
+    
+.config-banner h2{font-size:20px}
+
+.config-banner p:not(.eyebrow){font-size:9px}
+
+.config-banner .button{font-size:8px;
+    padding:10px 12px}
+    
+.setup-card{padding:11px}
+
+.setup-card h3{font-size:10px}
+
+.setup-card>div{font-size:8px
+    ;padding:8px}
+    
+.brands{padding:22px 0}
+
+.brands>p{font-size:7px;
+    margin-bottom:14px}
+    
+.brands>div{display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;font-size:12px}
+    
+.help-section{grid-template-columns:1fr;
+    gap:18px;padding:25px 0}
+    
+.help-intro>a{margin-top:15px;
+    padding:13px;
+    font-size:10px}
+    
+.faq details{font-size:9px;
+    padding:11px 0}
+    
+.newsletter{padding:22px 0}
+
+.newsletter-inner{display:block}
+
+.newsletter h2{font-size:16px}
+
+.newsletter p{font-size:8px}
+
+.newsletter form{margin-top:14px;
+    grid-template-columns:1fr auto;
+    gap:6px}
+    
+.newsletter input{min-width:0;padding:10px;
+    font-size:9px}
+    
+.newsletter .button{font-size:8px;padding:9px}
+
+.newsletter form small{font-size:7px}
+
+.footer{padding:24px 0 14px}
+
+.footer-main{grid-template-columns:1fr 1fr;
+    gap:24px 15px;padding-bottom:22px}
+    
+.footer-brand{grid-column:1/-1}
+
+.footer .logo{font-size:24px}
+
+.footer-brand p{font-size:8px}
+
+.footer-main h4{font-size:9px;
+    margin-bottom:9px}
+    
+.footer-main>div>a{font-size:8px}
+
+.footer-bottom{font-size:7px;
+    gap:12px;
+    line-height:1.5}
+    
+.footer-bottom span:last-child{text-align:right}}\n
